@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    /* Language and module output */
+    "target": "ES2022", // modern JS features, async/await, etc.
+    "module": "ESNext", // emit native ES modules
+    "moduleResolution": "Bundler", // allows extensionless imports in TS source
+
+    /* File structure */
+    "rootDir": "src", // your TS source
+    "outDir": "dist", // compiled output folder
+    "allowImportingTsExtensions": false, // TS doesn’t require .ts extensions
+    "resolveJsonModule": true,
+
+    /* Paths / aliases (optional) */
+    "baseUrl": "./src",
+    "paths": {
+      "@/*": ["*"]
+    },
+
+    /* Type safety & strictness */
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "noImplicitThis": true,
+    "alwaysStrict": true,
+
+    /* Emit options */
+    "sourceMap": false,
+    "declaration": false,
+    "removeComments": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist", "**/*.test.ts"]
+}
